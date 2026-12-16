@@ -75,4 +75,4 @@ Work top to bottom. Each item is one change set; verify it before the next.
 ### Low
 ```
 
-Leave out a severity heading that has no items. Number items across the whole plan (1, 2, 3...), not per severity.
+In **With**, name only abilities that discovery listed, spelled exactly as listed, or a WordPress screen. Leave out a severity heading that has no items. Number items across the whole plan (1, 2, 3...), not per severity.

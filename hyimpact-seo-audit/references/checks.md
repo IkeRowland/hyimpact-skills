@@ -47,7 +47,7 @@ Every `fail` from `seo-audit-site` is at least High. A `warn` is Medium unless t
 | Thin content on a key page (under about 300 words) | Medium |
 | Open Graph title or image missing on key pages | Low |
 
-**Headings:** `seo-analyze-post` doesn't count H1s. Read the content with `hyimpact/gutenberg-get-content` for block-editor pages, or the builder's read ability (for example `hyimpact/elementor-get-content`) for builder pages, and count H1 to H6 in order. Say the count is for the page content: the theme may print the page title as another H1.
+**Headings:** `seo-analyze-post` doesn't count H1s. Read the content with `hyimpact/gutenberg-get-content` (pass `include_raw_content: true`, `include_attributes: false`, `max_depth: 0`: headings inside Custom HTML blocks only show in the raw content) for block-editor pages, or the builder's read ability (for example `hyimpact/elementor-get-content`) for builder pages, and count H1 to H6 in order. Say the count is for the page content: the theme may print the page title as another H1. Its answer also says how to open the Block Editor Queue; that is for changes, so ignore it in an audit.
 
 Count pages per issue. A finding that affects many pages is one finding with a page count and up to ten example URLs.
 
@@ -99,9 +99,13 @@ Run PageSpeed at most three times per audit, one at a time. On a quota or connec
 
 ## Search Console
 
-1. Call `hyimpact/google-get-connection`. If it isn't `connected`, or `hyimpact/google-gsc-status` shows no property, write under "Search Console": "Not connected: the site isn't connected to Google in HyIMPACT, so this audit has no search data. Connect it on HyIMPACT > Google to add it next time." Go on.
-2. If connected, call `hyimpact/google-gsc-query` for the last 28 days: totals, top 25 pages and top 25 queries. Note the date range and the `synced_through` date it reports.
-3. Call `hyimpact/google-insights` (28 days) for the change against the period before.
-4. Call `hyimpact/google-gsc-inspect` for the home page and up to four key or problem pages (pages with findings, or top pages with falling clicks). Indexing verdicts other than indexed are High.
-5. Link search data to findings: add the page's clicks and impressions to each page finding, and raise a finding one level when it affects a top 10 page by clicks.
-6. Every number in this section names "Search Console, <start date> to <end date>".
+A site reaches Search Console either through HyIMPACT's own Google connection or, read-only, through Google Site Kit. Check both before saying it isn't connected.
+
+1. Call `hyimpact/google-get-connection` and `hyimpact/google-gsc-status`. If the connection is `connected` and a property is chosen, use the **full path** (steps 3 to 6).
+2. Otherwise call `hyimpact/google-insights` (28 days). If its `search.available` is true and `search` has no `error`, use the **insights path**: its source (for example `site_kit`) is how the site reads Search Console. Write "Search Console read through <source>" at the top of the section. Never set up or change the Google connection to get more data: the plugin may suggest `google-gsc-setup`, but that is a change, not part of an audit.
+   - If neither path has data, write under "Search Console": "Not connected: the site isn't connected to Google in HyIMPACT, so this audit has no search data. Connect it on HyIMPACT > Google to add it next time." Go on.
+3. **Totals and change.** Insights path: the `search` part of the insights answer gives totals against the period before, its date range, `synced_through`, the top 10 pages and top 10 queries, and any Google updates that overlap the period. Full path: `hyimpact/google-gsc-query` for the last 28 days (totals, top 25 pages and top 25 queries, `synced_through`) and `hyimpact/google-insights` for the change against the period before.
+4. **Indexing.** Full path only: `hyimpact/google-gsc-inspect` for the home page and up to four key or problem pages (pages with findings, or top pages with falling clicks). Indexing verdicts other than indexed are High. Insights path: list "URL inspection" under "Not run" with the reason "Search Console is read through <source>; inspecting URLs needs HyIMPACT's own Google connection".
+   - An insights answer can carry an `error` in `search` or `analytics`, for example when Site Kit doesn't share that data with the connected WordPress user's role. Treat that part as not run, quote the reason under "Not run", and raise a Medium finding that names the screen the error points to. This often happens only for one page (`url`) while the site totals work.
+5. **Link search data to findings.** Add the page's clicks and impressions to each page finding, and raise a finding one level when it affects a top 10 page by clicks. When clicks are too few to rank pages (under 10 in total), rank by impressions instead and say so.
+6. Every number in this section names "Search Console, <start date> to <end date>". If the insights answer also has Analytics data, you may add sessions and key events with "Google Analytics, <start> to <end>"; never mix the two sources in one number.

@@ -10,7 +10,7 @@ Use this for one URL on the connected site. It takes a minute or two; skip the l
 6. **Links.** Call `hyimpact/seo-links` with the post id: links out, links in. No links in means an orphan page.
 7. **Images.** Use the image checks from step 3's analysis; if it lists none, call `hyimpact/list-media` for images attached to the page. List images missing alt text.
 8. **Speed.** `hyimpact/google-psi-results` for the URL; if there's no result from the last 24 hours, one `hyimpact/google-psi-run` (mobile). Field data first, labeled.
-9. **Search Console** (when connected either way, see [checks.md](checks.md)): `hyimpact/google-insights` with the URL (last 28 days); `hyimpact/google-gsc-inspect` for its indexing verdict only on the full path, otherwise list it under "Not run" with the reason.
+9. **Search Console** (when `hyimpact/google-gsc-status` says connected, see [checks.md](checks.md)): `hyimpact/google-gsc-query` with `live: true`, `dimensions: [query]` and one filter `page equals <URL>` (last 28 days) for the page's queries; `hyimpact/google-gsc-inspect` for its indexing verdict only when `source` is `hyimpact`, otherwise list it under "Not run" with the reason.
 
 ## Layout (`PAGE-<slug>-<YYYY-MM-DD>.md`)
 

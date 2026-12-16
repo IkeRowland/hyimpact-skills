@@ -7,7 +7,7 @@ metadata:
   version: "0.1.0"
   plugin-min: "5.8.0"
   wave: "1"
-  shared-steps: "1.0.0"
+  shared-steps: "1.0.1"
 ---
 
 # SEO audit
@@ -19,14 +19,17 @@ You give the user a consistent, evidence-backed list of SEO issues on their site
 - Audit the whole site's technical and on-page SEO · audit one URL before or after a change · turn findings into a prioritized action plan.
 - Not for: fixing the issues (the plugin's built-in `seo-implement-action-plan` skill can work from the plan), writing content, or speed work beyond the findings.
 
-<!-- hyimpact:shared id=connect-and-check v=1.0.0 -->
+<!-- hyimpact:shared id=connect-and-check v=1.0.1 -->
 ## Before you start (HyIMPACT shared steps)
 
 Run these steps at the start of every run, in order. They are the same in every HyIMPACT skill.
 
 1. **Find the site.** Look for a connected MCP server that offers `mcp-adapter-discover-abilities` and `mcp-adapter-execute-ability`. Call abilities through `mcp-adapter-execute-ability`. If several sites are connected, ask which one, suggesting the one the user named. If none is connected, say: "This skill works through the HyIMPACT plugin. In WordPress, open HyIMPACT > Connect, pick this AI tool and follow the steps. Then ask me again." Stop.
 2. **Discover once.** Call `mcp-adapter-discover-abilities` once per run. Abilities start with `hyimpact/`; if discovery shows another prefix, use exactly what it returns. Call `mcp-adapter-get-ability-info` only for an ability you are about to use, just before its first use. If an ability this job needs is missing, say which step you can't do and skip or stop it. Never work around a missing ability with code, file edits or command-line tools.
-3. **Check the plugin and skills versions.** If `hyimpact/skills-version` is registered, call it. If the plugin version it reports is below this skill's `plugin-min`, say which version is needed and stop. If its `latest` is newer than this skill's `version`, tell the user once that a newer release exists and offer to reinstall the HyIMPACT skills from their repo URL, then continue. If `hyimpact/skills-version` isn't registered, skip this check silently: the abilities this skill needs are the test (step 2).
+3. **Check the plugin and skills versions.** If `hyimpact/skills-version` is registered, call it.
+   - **Plugin:** compare its `plugin_version` (the plugin's own version) with this skill's `plugin-min`. If it is lower, say which version is needed and stop. Never use `plugin_min_for_latest` for this: it is the version the newest skills release needs, not the version installed. If the answer has no `plugin_version` (plugins before 5.9.1), don't guess a version: the abilities this skill needs are the test (step 2).
+   - **Skills:** if its `latest` is newer than this skill's `version`, tell the user once that a newer release exists and offer to reinstall the HyIMPACT skills from their repo URL, then continue. If `plugin_version` is also below `plugin_min_for_latest`, say the plugin needs updating before that release.
+   - If `hyimpact/skills-version` isn't registered, skip this check silently: the abilities this skill needs are the test (step 2).
 4. **Know the rules.** Call `hyimpact/portal-status`, and `hyimpact/approval-mode` if it is registered. Note whether the site is paired with an Agency Portal and whether changes need approval. Read "Changes" below before any change.
 5. **Load the site context.** Call `hyimpact/memory-list` and read, with `hyimpact/memory-get`, only the memories named exactly "HyIMPACT site brief", "HyIMPACT brand voice" and "HyIMPACT design system". Use what they say and don't ask for it again. If the brief is missing, offer once to run the `hyimpact` skill's site brief, then go on with the job. When you learn something new about the business, audience, goals, offer, key pages or voice, offer to update the brief at the end of the run.
 6. **Load only the built-in skills you need.** The discovery instructions list the plugin's built-in skills. Load at most two with `hyimpact/skill-get`, using the slug exactly as listed, and only when a step needs one.

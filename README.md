@@ -14,6 +14,10 @@ Each skill is a folder of plain instructions your AI reads. The skills don't hol
 | `hyimpact-local-seo` | Makes your business name, address, phone, opening hours and local business schema correct and consistent across the site, and builds location pages in your own page builder. Your Google Business Profile isn't touched. |
 | `hyimpact-performance` | Finds out why pages are slow, using real-visitor Core Web Vitals first, ranks the fixes, applies the ones the plugin supports one at a time and measures before and after. |
 | `hyimpact-accessibility` | Reviews pages against WCAG 2.2 AA and fixes alt text, headings, labels and contrast where your builder allows. Not a full conformance audit. |
+| `hyimpact-content` | Plans articles from your own Search Console data and content, writes briefs, writes in your voice, checks each article against a written quality bar and publishes it in your site's editor with its SEO fields. Refreshes stale posts. No paid keyword data. |
+| `hyimpact-site-architecture` | Reviews your pages, URLs, menus and internal links, sets a performance budget, writes redirect maps and applies them, then checks every redirect lands in one hop. |
+| `hyimpact-cro` | Reviews key pages, forms and popups for conversion, ranks the changes, writes A/B test plans with sample sizes, and makes the changes you choose in your builder and form plugin. |
+| `hyimpact-woocommerce` | Checks your catalogue for missing images, descriptions, prices and SEO fields and for broken data, improves product pages in your voice and reviews checkout. Price and stock changes happen only after you confirm them in money terms. |
 
 More skills (content, design, build, launch and more) arrive in later releases. See the [changelog](CHANGELOG.md).
 

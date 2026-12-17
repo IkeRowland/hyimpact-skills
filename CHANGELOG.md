@@ -15,3 +15,7 @@ All notable changes to HyIMPACT Skills are listed here. Versions follow [Semanti
 - `hyimpact-local-seo`: name, address and phone consistency, local business schema and location pages on the site. Google Business Profile and map rankings are out of scope.
 - `hyimpact-performance`: Core Web Vitals from real-visitor data first, causes and ranked fixes; applies the plugin's speed fixes one at a time and measures before and after.
 - `hyimpact-accessibility`: a WCAG 2.2 AA review of chosen pages with fixes for alt text, headings, labels and contrast. Not a full conformance audit.
+- `hyimpact-content`: content plans from your own Search Console data and content, briefs, articles in your voice checked against a written quality bar, publishing with SEO fields, and stale-post refreshes. No paid keyword data.
+- `hyimpact-site-architecture`: a structure review with a performance budget, redirect maps applied through the plugin, and a one-hop check for every redirect.
+- `hyimpact-cro`: conversion reviews of pages, forms and popups, A/B test plans with sample size and duration, and changes through your builder and form plugin.
+- `hyimpact-woocommerce`: store health, product page improvements and a cart and checkout review. Price and stock changes only after you confirm the exact change in money terms.

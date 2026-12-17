@@ -9,6 +9,10 @@ Pick the row whose job fits the user's request best. Route only to a skill that 
 | Local business details on the site: name, address, phone, local schema, location pages | "Fix my local SEO" · "Add local business schema" · "Our address is wrong on some pages" · "Make a page for each location" · "Help us show up in local search" | `hyimpact-local-seo` | 1 | Fixes need approval on portal sites; Google Business Profile and map rankings are out of scope |
 | Diagnose slow pages and fix Core Web Vitals | "Why is my site slow?" · "Fix my Core Web Vitals" · "Improve my PageSpeed score" · "Speed up the homepage" · "Check LCP, INP and CLS" | `hyimpact-performance` | 1 | The plugin's PageSpeed abilities; most automatic fixes need LiteSpeed Cache or Elementor; fixes need approval on portal sites |
 | Review and fix accessibility (WCAG 2.2 AA) | "Check my site's accessibility" · "Is my site WCAG compliant?" · "Fix accessibility issues" · "Add missing alt text" · "Make the site usable for everyone" | `hyimpact-accessibility` | 1 | Fixes need approval on portal sites; not a full conformance audit |
+| Plan, brief, write, check and publish articles; refresh old posts | "Plan our blog content" · "Write a content brief for…" · "Write a blog post about…" · "Rewrite this article" · "Refresh our old posts" | `hyimpact-content` | 1 | Search Console data only when the site is connected to Google; works without it. No paid keyword data. Publishing needs approval on portal sites |
+| Site structure, URLs, menus, internal links, redirects | "Review my site structure" · "Find orphan pages" · "Plan redirects for the new URLs" · "Fix redirect chains" · "Improve internal linking" | `hyimpact-site-architecture` | 1 | Applying redirects needs the plugin's SEO module live; changes need approval on portal sites |
+| Conversion: pages, forms and popups reviewed and improved, A/B test plans | "Get more leads from my site" · "Improve this landing page" · "Review my contact form" · "Make my call to action better" · "Plan an A/B test" | `hyimpact-cro` | 1 | Changes through the page's builder and form plugin; changes need approval on portal sites; the plugin doesn't run A/B tests |
+| WooCommerce store: catalogue health, product pages, cart and checkout, price and stock changes | "Check my store" · "Find products with missing images" · "Improve product descriptions" · "Review my checkout" · "Change this product's price" | `hyimpact-woocommerce` | 1 | WooCommerce 9.0 or later; price and stock changes only after you confirm them in money terms; no orders, coupons, shipping or payment changes |
 
 ## Handled here, not routed
 
@@ -22,9 +26,9 @@ Pick the row whose job fits the user's request best. Route only to a skill that 
 Decline these plainly, with what you can do instead. More skills arrive in later releases; if a newer release is available (shared step 3), say so.
 
 - Changing the site beyond the jobs above: editing pages, menus, forms or settings for other reasons.
-- Writing or publishing content (pages, blog posts, product copy).
-- Design, page builds, redesigns, launches, clones or migrations.
-- Tracking and analytics set-up, conversion work, store work.
+- Design, new page builds, redesigns, launches, clones or migrations.
+- Tracking and analytics set-up.
+- Store orders, refunds, coupons, payment, tax and shipping settings.
 - Google Business Profile, map rankings, reviews, and tracking AI mentions.
 - Updates, backups, malware, security reviews and troubleshooting.
 - Anything not about the connected WordPress site (ads accounts, social media, email campaigns).

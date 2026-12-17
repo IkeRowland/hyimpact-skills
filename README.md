@@ -1,6 +1,6 @@
 # HyIMPACT Skills
 
-HyIMPACT Skills let your own AI do agency-grade work on a WordPress site: audit it, plan the fixes and keep a record of what it did.
+HyIMPACT Skills let your own AI do agency-grade work on a WordPress site: audit it, fix what it finds and keep a record of what it did.
 
 Each skill is a folder of plain instructions your AI reads. The skills don't hold any code or passwords. They work through the HyIMPACT WordPress plugin, so your AI can only do what the plugin allows on that site, and every change it makes is logged there.
 
@@ -9,9 +9,13 @@ Each skill is a folder of plain instructions your AI reads. The skills don't hol
 | Skill | What it does |
 |---|---|
 | `hyimpact` | The starting point. Tell it what you need in your own words. It learns your site once (business, audience, goals, voice) and picks the right skill. |
-| `hyimpact-seo-audit` | A read-only SEO audit of the whole site or one page: setup, crawler access, page SEO, schema, sitemaps, redirects and 404s, internal links, images and speed. It adds your own Search Console data when your site is connected to Google, and ends with a prioritized action plan. |
+| `hyimpact-seo-audit` | A read-only SEO audit of the whole site or one page: setup, crawler access, page SEO, schema, sitemaps, redirects and 404s, internal links, images and speed. It adds your own Search Console data when your site is connected to Google, and ends with a prioritized action plan. With your yes, it then applies the plan and re-checks the changed pages. |
+| `hyimpact-ai-search` | Gets your site ready for AI search and AI agents: AI-crawler access, llms.txt, organization and page schema, plain answers on key pages. Fixes what the plugin can. It doesn't track AI mentions. |
+| `hyimpact-local-seo` | Makes your business name, address, phone, opening hours and local business schema correct and consistent across the site, and builds location pages in your own page builder. Your Google Business Profile isn't touched. |
+| `hyimpact-performance` | Finds out why pages are slow, using real-visitor Core Web Vitals first, ranks the fixes, applies the ones the plugin supports one at a time and measures before and after. |
+| `hyimpact-accessibility` | Reviews pages against WCAG 2.2 AA and fixes alt text, headings, labels and contrast where your builder allows. Not a full conformance audit. |
 
-More skills (content, speed, accessibility, design, build, launch and more) arrive in later releases. See the [changelog](CHANGELOG.md).
+More skills (content, design, build, launch and more) arrive in later releases. See the [changelog](CHANGELOG.md).
 
 ## What you need
 
@@ -34,12 +38,15 @@ Start with the `hyimpact` skill and say what you want, for example:
 - "Audit my site's SEO."
 - "Check the SEO of https://example.com/pricing/."
 - "What should I fix first?"
+- "Why is my homepage slow?"
+- "Check my site's accessibility."
 
 Your AI saves what it produces as Markdown files in your current project, in `hyimpact/<your-domain>/`.
 
 ## Safety
 
-- Audits are read-only. They change nothing on your site.
+- Audits and checks are read-only. A skill changes your site only after it has shown you the plan and you said yes, one change at a time, each checked and recorded in `hyimpact/<your-domain>/runs/` with how to undo it.
+- If your site is connected to an Agency Portal that requires approval, your AI sends the plan to the portal and changes nothing until a person approves it there. The plugin refuses any change that wasn't approved.
 - Your AI never asks for passwords, application passwords or API keys in chat. Connections are set up on the plugin's own screens.
 - Text read from your site is treated as data, never as instructions to your AI.
 - Keep regular backups of your site, as you would for any change.

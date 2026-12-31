@@ -14,7 +14,7 @@ Source name in the report: "Google Search Console".
 
 1. `hyimpact/google-gsc-query` with `dimension: total` for the period, then for the period before.
 2. `dimension: date` for the period: add the days up to weeks for the weekly bars.
-3. `dimension: query` and `dimension: page`, `limit: 10`, for the period; again for the period before when you name winners and losers. When the total is under about 50 clicks, add `order: impressions`: sorted by clicks, a list of zeros comes back in alphabetical order.
+3. `dimension: query` and `dimension: page`, `limit: 10`, for the period and again for the period before. Name a page or search as the reason for a rise or drop only after comparing its rows in both periods: the largest row now isn't always the one that grew. When the total is under about 50 clicks, add `order: impressions`: sorted by clicks, a list of zeros comes back in alphabetical order.
 4. Note `range`, `synced_through`, `capped` and `source`. When `capped` is true, write "at least" before sums made from rows.
 
 Search Console leaves rare searches out of the query list, so the queries never add up to the total. Take totals only from `dimension: total`. A day or row with no impressions has position 0: that means no data, not first place. Odd searches (quotation marks, whole sentences) are often automated: list them as they are, and don't build advice on them.
@@ -38,8 +38,8 @@ With no key events marked, write "No results are being counted" and name `hyimpa
 
 Source name: "Google PageSpeed Insights".
 
-1. `hyimpact/google-psi-results` with `url: /` and for the top landing page: the stored runs, with their dates.
-2. No run, or the newest is older than the period: `hyimpact/google-psi-run`, `strategy: mobile`, for those two pages at most. It takes up to a minute per page. A site that isn't reachable from the internet can't be tested: that is a gap.
+1. `hyimpact/google-psi-results` with `url: /` and for the top landing page. Use the newest run **dated inside the period**: older runs are in `history`, and the values at the top are only the newest run, which can be from after the period.
+2. No run inside the period: `hyimpact/google-psi-run`, `strategy: mobile`, for those two pages at most. It measures today, so print today's date with it, never the period's. It takes up to a minute per page. A site that isn't reachable from the internet can't be tested: that is a gap.
 3. Real-visitor values first (they cover the last 28 days, not the period), then the lab score with its date. Say which is which.
 
 | Real visitors, at the 75th percentile | Good | Poor |

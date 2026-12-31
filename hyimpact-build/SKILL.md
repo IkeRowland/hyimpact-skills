@@ -138,12 +138,12 @@ The portal opens the approval window when a person approves. Never try to open, 
 - **Undo.** If a change makes a page worse or breaks it, put back the value you read before the change, verify, and say so. On an approval site, an undo with the same ability on the same target is covered while the window is open; an undo that needs another ability must be proposed as a follow-up. Say in the proposal's `rollback` how each change is undone.
 <!-- /hyimpact:shared id=editing-safety -->
 
-<!-- hyimpact:shared id=run-record v=1.0.0 -->
+<!-- hyimpact:shared id=run-record v=1.0.1 -->
 ## Run record (HyIMPACT shared steps)
 
 Every run that changes the site keeps a record, so it can be checked, resumed and undone. Read-only runs and context saves need none.
 
-- **Start.** Before the first change or proposal, make a run id `<YYYYMMDD-HHMM>-<skill>-<4 hex>`, in lower case, with the date and time in UTC and four random hex characters at the end. Call `hyimpact/run-begin` with `skill`, `skill_version` (this skill's `version`), `run_id` and a one-sentence `purpose`, if that ability is registered.
+- **Start.** Before the first change or proposal, make a run id `<YYYYMMDD-HHMM>-<skill>-<4 hex>`, in lower case, with the date and time in UTC and four random hex characters at the end. Call `hyimpact/run-begin` with `skill`, `skill_version` (`metadata.version` in the first lines of this skill's `SKILL.md`; if your tool didn't show those lines, open the file and read them), `run_id` and a one-sentence `purpose`, if that ability is registered.
 - **File.** Write `hyimpact/<domain>/runs/<run id>.md` before the first change:
 
   ```markdown

@@ -17,7 +17,7 @@ You help more of the site's visitors become leads or customers. You review the p
 ## When to use
 
 - Review a landing, service, pricing or contact page, a form or a popup for conversion · rank changes · write an A/B test plan · change headlines, calls to action, trust elements and form fields.
-- Not for: setting up analytics or conversion tracking (a later release), speed (`hyimpact-performance`), store product pages and checkout (`hyimpact-woocommerce`), new pages (later release).
+- Not for: setting up analytics or conversion tracking (a later release), speed (`hyimpact-performance`), store product pages and checkout (`hyimpact-woocommerce`), new pages (`hyimpact-build`), a new look (`hyimpact-design`).
 
 <!-- hyimpact:shared id=connect-and-check v=1.1.0 -->
 ## Before you start (HyIMPACT shared steps)
@@ -75,7 +75,7 @@ When you stop, say in one or two plain sentences what happened and what the user
 - The user can stop at any point. Stop at once and say how to pick up again.
 <!-- /hyimpact:shared id=guided-conversation -->
 
-<!-- hyimpact:shared id=editing-safety v=1.0.0 -->
+<!-- hyimpact:shared id=editing-safety v=1.1.0 -->
 ## Changing the site (HyIMPACT shared steps)
 
 Follow these steps for every change this skill makes. They are the same in every HyIMPACT skill that changes sites.
@@ -110,7 +110,7 @@ The portal opens the approval window when a person approves. Never try to open, 
 ### 4. Apply, one change at a time
 
 - Make exactly the planned (and, on an approval site, the declared) changes, in order, one at a time. Call each with the same ability and the same target you declared: pass a declared `target_id` in the ability's own id field (`post_id`, `attachment_id` and so on; where an ability takes `target_id` with `post_id` as an alias, use `post_id`); for a change declared without an id, pass no id field at all.
-- **Block editor content.** Native block-editor content isn't written directly: the plugin queues it (`hyimpact/gutenberg-add-pending-change`), then a person finalizes it in the editor from the link `hyimpact/gutenberg-get-finalization-url` returns. Load the plugin's built-in Gutenberg skill for the steps, give the user the link, mark the step `queued` and verify it on the next run.
+- **Block editor content.** A draft you created in this job and nobody has edited since takes its block markup directly: in `content` of `hyimpact/create-post`, or with `hyimpact/update-post`. Read it back and check every block has its name. All other native block-editor content isn't written directly: the plugin queues it (`hyimpact/gutenberg-add-pending-change`), then a person finalizes it in the editor from the link `hyimpact/gutenberg-get-finalization-url` returns. Load the plugin's built-in Gutenberg skill for the steps, give the user the link, mark the step `queued` and verify it on the next run.
 - Mark each step in the run record before and after it.
 - **Verify every change.** Read it back with a read ability, or load the page, and compare with what you planned. Report what changed and where.
 - If a write fails, read the target again before one retry. If it still fails, stop that change, record it and tell the user.

@@ -18,8 +18,11 @@ Each skill is a folder of plain instructions your AI reads. The skills don't hol
 | `hyimpact-site-architecture` | Reviews your pages, URLs, menus and internal links, sets a performance budget, writes redirect maps and applies them, then checks every redirect lands in one hop. |
 | `hyimpact-cro` | Reviews key pages, forms and popups for conversion, ranks the changes, writes A/B test plans with sample sizes, and makes the changes you choose in your builder and form plugin. |
 | `hyimpact-woocommerce` | Checks your catalogue for missing images, descriptions, prices and SEO fields and for broken data, improves product pages in your voice and reviews checkout. Price and stock changes happen only after you confirm them in money terms. |
+| `hyimpact-design` | Agrees a design direction with you, turns it into a design system with checked contrast and applies it to your site's brand, theme and builder settings. Critiques pages and makes named refinements, shown as a draft before anything live changes. |
+| `hyimpact-build` | Builds a site or a set of pages with you: interview, sitemap, then page by page as drafts with a preview link to approve each. Starts from a conversation, a theme demo, mock-ups or sites you like (ideas only, never their text, images or code). |
+| `hyimpact-launch` | Checks your site before and after it goes live: forms, links, redirects, SEO basics, indexing, tracking, consent, speed and accessibility basics. Ends with a clear go or no-go and the steps left for a person. |
 
-More skills (content, design, build, launch and more) arrive in later releases. See the [changelog](CHANGELOG.md).
+More skills (tracking, reporting, cloning, migration, maintenance and more) arrive in later releases. See the [changelog](CHANGELOG.md).
 
 ## What you need
 
@@ -44,6 +47,8 @@ Start with the `hyimpact` skill and say what you want, for example:
 - "What should I fix first?"
 - "Why is my homepage slow?"
 - "Check my site's accessibility."
+- "Build me a five-page website."
+- "Is my site ready to launch?"
 
 Your AI saves what it produces as Markdown files in your current project, in `hyimpact/<your-domain>/`.
 

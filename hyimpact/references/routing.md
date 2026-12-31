@@ -13,6 +13,19 @@ Pick the row whose job fits the user's request best. Route only to a skill that 
 | Site structure, URLs, menus, internal links, redirects | "Review my site structure" · "Find orphan pages" · "Plan redirects for the new URLs" · "Fix redirect chains" · "Improve internal linking" | `hyimpact-site-architecture` | 1 | Applying redirects needs the plugin's SEO module live; changes need approval on portal sites |
 | Conversion: pages, forms and popups reviewed and improved, A/B test plans | "Get more leads from my site" · "Improve this landing page" · "Review my contact form" · "Make my call to action better" · "Plan an A/B test" | `hyimpact-cro` | 1 | Changes through the page's builder and form plugin; changes need approval on portal sites; the plugin doesn't run A/B tests |
 | WooCommerce store: catalogue health, product pages, cart and checkout, price and stock changes | "Check my store" · "Find products with missing images" · "Improve product descriptions" · "Review my checkout" · "Change this product's price" | `hyimpact-woocommerce` | 1 | WooCommerce 9.0 or later; price and stock changes only after you confirm them in money terms; no orders, coupons, shipping or payment changes |
+| Design: direction, design system, critique, refinements | "Our site looks generic" · "Pick colors and fonts" · "Make a design system" · "Critique this page's design" · "Make the homepage bolder" · "Fix the spacing" | `hyimpact-design` | 1 | Applying colors and fonts depends on what the theme and builder let the plugin set; changes need approval on portal sites |
+| Build a new site or new pages, from a conversation, a theme demo, mock-ups or sites the user likes | "Build me a website" · "Start from a theme demo" · "Build this mock-up in WordPress" · "Make something like this site" · "Add five service pages" | `hyimpact-build` | 1 | Demo imports only on a site that isn't live; patterns only from other people's sites; changes need approval on portal sites |
+| Check a site before and after it goes live; test every form | "Is my site ready to launch?" · "Run a pre-launch check" · "We go live tomorrow" · "Check the site after launch" · "Test all my forms" | `hyimpact-launch` | 1 | Form tests send the real notification emails, so it asks first; backups, DNS and SSL are checked by a person |
+
+## Close matches
+
+| The request | Goes to |
+|---|---|
+| "Improve this page" | Ask what for: looks → `hyimpact-design`; more enquiries or sales → `hyimpact-cro`; search → `hyimpact-seo-audit` |
+| One article | `hyimpact-content`; several new pages or a site → `hyimpact-build` |
+| A new page for each location | `hyimpact-local-seo` |
+| Colors that are hard to read | `hyimpact-accessibility` for one site-wide review; `hyimpact-design` when the colors themselves should change |
+| "Test my contact form" | `hyimpact-launch`; "make my contact form better" → `hyimpact-cro` |
 
 ## Handled here, not routed
 
@@ -26,7 +39,7 @@ Pick the row whose job fits the user's request best. Route only to a skill that 
 Decline these plainly, with what you can do instead. More skills arrive in later releases; if a newer release is available (shared step 3), say so.
 
 - Changing the site beyond the jobs above: editing pages, menus, forms or settings for other reasons.
-- Design, new page builds, redesigns, launches, clones or migrations.
+- A full copy of an existing site, or moving a site to another host.
 - Tracking and analytics set-up.
 - Store orders, refunds, coupons, payment, tax and shipping settings.
 - Google Business Profile, map rankings, reviews, and tracking AI mentions.

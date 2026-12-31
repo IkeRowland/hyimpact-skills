@@ -19,3 +19,6 @@ All notable changes to HyIMPACT Skills are listed here. Versions follow [Semanti
 - `hyimpact-site-architecture`: a structure review with a performance budget, redirect maps applied through the plugin, and a one-hop check for every redirect.
 - `hyimpact-cro`: conversion reviews of pages, forms and popups, A/B test plans with sample size and duration, and changes through your builder and form plugin.
 - `hyimpact-woocommerce`: store health, product page improvements and a cart and checkout review. Price and stock changes only after you confirm the exact change in money terms.
+- `hyimpact-design`: a design direction agreed in words, a design system with contrast checked, applied through the site's brand, theme and builder settings; scored critiques and named refinements shown as a draft first.
+- `hyimpact-build`: new sites and pages from a conversation, a theme demo, mock-ups or sites you like, built page by page as drafts with a preview link for each. From other people's sites it takes patterns only, never text, images or code.
+- `hyimpact-launch`: checks before and after going live, with every form tested, a clear go or no-go and the steps left for a person.

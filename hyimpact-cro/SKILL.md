@@ -17,7 +17,7 @@ You help more of the site's visitors become leads or customers. You review the p
 ## When to use
 
 - Review a landing, service, pricing or contact page, a form or a popup for conversion · rank changes · write an A/B test plan · change headlines, calls to action, trust elements and form fields.
-- Not for: setting up analytics or conversion tracking (a later release), speed (`hyimpact-performance`), store product pages and checkout (`hyimpact-woocommerce`), new pages (`hyimpact-build`), a new look (`hyimpact-design`).
+- Not for: setting up analytics or conversion tracking (`hyimpact-tracking`), speed (`hyimpact-performance`), store product pages and checkout (`hyimpact-woocommerce`), new pages (`hyimpact-build`), a new look (`hyimpact-design`).
 
 <!-- hyimpact:shared id=connect-and-check v=1.1.0 -->
 ## Before you start (HyIMPACT shared steps)

@@ -21,8 +21,10 @@ Each skill is a folder of plain instructions your AI reads. The skills don't hol
 | `hyimpact-design` | Agrees a design direction with you, turns it into a design system with checked contrast and applies it to your site's brand, theme and builder settings. Critiques pages and makes named refinements, shown as a draft before anything live changes. |
 | `hyimpact-build` | Builds a site or a set of pages with you: interview, sitemap, then page by page as drafts with a preview link to approve each. Starts from a conversation, a theme demo, mock-ups or sites you like (ideas only, never their text, images or code). |
 | `hyimpact-launch` | Checks your site before and after it goes live: forms, links, redirects, SEO basics, indexing, tracking, consent, speed and accessibility basics. Ends with a clear go or no-go and the steps left for a person. |
+| `hyimpact-tracking` | Checks that Google Analytics, Tag Manager, ad tags and the cookie banner work together: what fires, what is counted twice, what loads before consent. Sets them up or fixes them through the plugin. Never asks for your Google password. |
+| `hyimpact-site-report` | Turns Search Console, Google Analytics, speed tests and the plugin's change log into one short report for the month you choose, as text and as a page that prints to PDF. Every number names its source and dates; what is missing is said, never guessed. |
 
-More skills (tracking, reporting, cloning, migration, maintenance and more) arrive in later releases. See the [changelog](CHANGELOG.md).
+More skills (cloning, migration, maintenance and more) arrive in later releases. See the [changelog](CHANGELOG.md).
 
 ## What you need
 

@@ -22,3 +22,5 @@ All notable changes to HyIMPACT Skills are listed here. Versions follow [Semanti
 - `hyimpact-design`: a design direction agreed in words, a design system with contrast checked, applied through the site's brand, theme and builder settings; scored critiques and named refinements shown as a draft first.
 - `hyimpact-build`: new sites and pages from a conversation, a theme demo, mock-ups or sites you like, built page by page as drafts with a preview link for each. From other people's sites it takes patterns only, never text, images or code.
 - `hyimpact-launch`: checks before and after going live, with every form tested, a clear go or no-go and the steps left for a person.
+- `hyimpact-tracking`: a check of Google Analytics, Tag Manager, ad tags and consent, with set-up and fixes through the plugin, the banner always before the tags. Connecting Google stays on the plugin's own screen.
+- `hyimpact-site-report`: a report for a chosen period from Search Console, Google Analytics, PageSpeed and the change log, in Markdown and as one printable HTML file. Missing data is labelled, never estimated.

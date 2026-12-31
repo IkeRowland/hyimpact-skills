@@ -16,6 +16,8 @@ Pick the row whose job fits the user's request best. Route only to a skill that 
 | Design: direction, design system, critique, refinements | "Our site looks generic" · "Pick colors and fonts" · "Make a design system" · "Critique this page's design" · "Make the homepage bolder" · "Fix the spacing" | `hyimpact-design` | 1 | Applying colors and fonts depends on what the theme and builder let the plugin set; changes need approval on portal sites |
 | Build a new site or new pages, from a conversation, a theme demo, mock-ups or sites the user likes | "Build me a website" · "Start from a theme demo" · "Build this mock-up in WordPress" · "Make something like this site" · "Add five service pages" | `hyimpact-build` | 1 | Demo imports only on a site that isn't live; patterns only from other people's sites; changes need approval on portal sites |
 | Check a site before and after it goes live; test every form | "Is my site ready to launch?" · "Run a pre-launch check" · "We go live tomorrow" · "Check the site after launch" · "Test all my forms" | `hyimpact-launch` | 1 | Form tests send the real notification emails, so it asks first; backups, DNS and SSL are checked by a person |
+| Tracking and consent: Google Analytics, Tag Manager, tags, events, cookie banner | "Set up Google Analytics" · "Is my tracking working?" · "Add Google Tag Manager" · "Track form submissions" · "Do we load cookies before consent?" | `hyimpact-tracking` | 1 | Google sign-in happens on the plugin's own screen; without it, paste the tag IDs. Changes need approval on portal sites; no legal advice, no work inside Tag Manager or Google Ads |
+| A dated site report: search, visitors, speed and what changed | "Make this month's site report" · "How did the site do last month?" · "What changed on the site?" · "Report for my boss" · "Show me our traffic" | `hyimpact-site-report` | 1 | Read-only. Search and visitor numbers need Google connected in the plugin; without it the report says so. On portal sites the portal holds the official client report |
 
 ## Close matches
 
@@ -40,7 +42,6 @@ Decline these plainly, with what you can do instead. More skills arrive in later
 
 - Changing the site beyond the jobs above: editing pages, menus, forms or settings for other reasons.
 - A full copy of an existing site, or moving a site to another host.
-- Tracking and analytics set-up.
 - Store orders, refunds, coupons, payment, tax and shipping settings.
 - Google Business Profile, map rankings, reviews, and tracking AI mentions.
 - Updates, backups, malware, security reviews and troubleshooting.

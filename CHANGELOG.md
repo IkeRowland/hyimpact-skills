@@ -9,6 +9,7 @@ All notable changes to HyIMPACT Skills are listed here. Versions follow [Semanti
 - `hyimpact`: the starting point. Learns your site once with a short site brief, saves it where every skill and AI tool can read it, and routes your request to the right skill.
 - `hyimpact-seo-audit`: a read-only SEO audit of the whole site or one page, with your own Search Console data when connected and a prioritized action plan.
 - Install guide written for your AI ([INSTALL.md](INSTALL.md)).
+- Updates: a skill tells you once when a newer release is out, and "update the HyIMPACT skills" installs it. Every skill checks that your plugin is new enough before it starts (HyIMPACT 5.9.6 or later).
 - Changing a site safely: every skill that changes a site plays its plan back first, keeps a run record you can check and resume, verifies each change and can undo it. On a site connected to an Agency Portal that requires approval, the skill sends one proposal for the portal and makes only the approved changes while the approval window is open.
 - `hyimpact-seo-audit` can now apply its action plan through the plugin's own action-plan skill, then re-checks the changed pages.
 - `hyimpact-ai-search`: AI-crawler access, llms.txt, organization and page schema, plain answers and agent readiness, with fixes through the plugin. No AI-visibility tracking.

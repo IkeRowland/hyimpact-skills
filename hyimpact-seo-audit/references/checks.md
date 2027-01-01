@@ -103,7 +103,7 @@ Read search data only through the plugin's Search Console abilities. The plugin 
 
 1. Call `hyimpact/google-gsc-status`. Note its `source` (`hyimpact` or `site_kit`).
    - `connection` is `connected` and `property` is set: go on with step 2. Write "Search Console read through <HyIMPACT's Google connection, or Site Kit>" at the top of the section.
-   - Otherwise write under "Search Console": "Not connected: the site isn't connected to Google in HyIMPACT, so this audit has no search data. Connect it on HyIMPACT > Google to add it next time." Go on. If the answer has no `source` (plugins before 5.9.2) and the site uses Site Kit, add: "If Search Console is set up in Site Kit, updating HyIMPACT to 5.9.2 or later lets this audit read it."
+   - Otherwise write under "Search Console": "Not connected: the site isn't connected to Google in HyIMPACT, so this audit has no search data. Connect it on HyIMPACT > Google to add it next time." Go on.
 2. **Totals and top lists.** `hyimpact/google-gsc-query` for the last 28 days: `dimension: total`, then `page` and `query` (top 25 each). Note the `range` and `synced_through` it reports.
 3. **Change.** `hyimpact/google-insights` (28 days) for the change against the period before and the Google updates that overlap it.
 4. **Indexing.** With `source: hyimpact`: `hyimpact/google-gsc-inspect` for the home page and up to four key or problem pages (pages with findings, or top pages with falling clicks). Indexing verdicts other than indexed are High. With `source: site_kit`: list "URL inspection" under "Not run" with the reason "Search Console is read through Site Kit; URL inspection needs HyIMPACT's own Google connection".

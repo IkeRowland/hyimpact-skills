@@ -28,7 +28,7 @@ More skills (cloning, migration, maintenance and more) arrive in later releases.
 
 ## What you need
 
-- A WordPress site with the **HyIMPACT plugin** installed and **AI Abilities** turned on.
+- A WordPress site with the **HyIMPACT plugin 5.9.6 or later** installed and **AI Abilities** turned on.
 - An AI tool that reads agent skills: **Claude Code**, **Claude Desktop** (the Code tab), **Cursor** or **Codex**.
 - Your AI tool connected to the site. In WordPress, open **HyIMPACT > Connect**, pick your AI tool and follow the steps. Connect with your own WordPress user, never a shared login, so the site's log shows who did what.
 

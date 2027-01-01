@@ -27,7 +27,7 @@ If the user gave you a local copy of the repository instead, use that folder as 
 
 ## 3. Copy the skills
 
-1. Create the skills folder from step 1 if it doesn't exist.
+1. Create the skills folder from step 1 if it doesn't exist. Your tool may ask the user to allow writing there. That is expected: say what you are about to copy and replace, and wait for their yes. Never try to get around the question.
 2. Copy every folder named `hyimpact` or starting with `hyimpact-` from the repository into the skills folder. Each folder holds a `SKILL.md`. Copy the whole folder, including its `references` folder.
 3. If a folder with the same name is already there, replace it completely (delete the old folder, then copy the new one), so no old files are left behind.
 4. Don't touch any other skill in the folder. Don't copy the repository's other files (README, LICENSE and so on) into the skills folder.
@@ -58,7 +58,15 @@ Tell the user:
 
 ## Update
 
-When the user asks to update HyIMPACT Skills, or the plugin says a newer release exists: repeat steps 1 to 4. Step 3 replaces each `hyimpact` and `hyimpact-*` folder with the new release's copy. Also delete any `hyimpact-*` folder in the skills folder that the new release no longer has, after telling the user which. Report the old and new versions.
+When the user asks to update HyIMPACT Skills, or says yes after a skill told them that a newer release is out:
+
+1. Find the folder the HyIMPACT skills are in now and update them there; don't install a second copy elsewhere. Note the version you have: the `version` under `metadata` in its `hyimpact/SKILL.md`.
+2. Get the files (step 2) and read `release.json`: `version` is the new release, `plugin_min` the HyIMPACT plugin version it needs, `skills` the list of its skills. If the new version isn't newer than yours, say that the skills are up to date, delete the temporary folder and stop.
+3. If a site is connected and its plugin is older than `plugin_min`, say so and ask whether to go on: the new skills will stop on that site until the plugin is updated.
+4. Copy the skills (step 3), but keep the temporary folder until the end. Copying replaces each `hyimpact` and `hyimpact-*` folder completely. Changes the user made inside those folders are lost, so tell them before you replace a folder they edited.
+5. If your skills folder holds a `hyimpact-*` folder that isn't in `release.json`, tell the user which one and delete it after their yes.
+6. Check that every skill named in `release.json` is in your skills folder and has the new version, then reload (step 4).
+7. Report the old and the new version and what changed, from `CHANGELOG.md`, then delete the temporary folder.
 
 ## Remove
 

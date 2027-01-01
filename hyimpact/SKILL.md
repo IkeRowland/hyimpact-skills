@@ -1,13 +1,13 @@
 ---
 name: hyimpact
-description: The starting point for work on a WordPress site connected through the HyIMPACT plugin. Learns the site once with a short site brief (business, audience, goals, offer, key pages, voice) saved where every skill and AI tool can read it, then turns a request in the user's own words into the right HyIMPACT skill and hands over. Use when the user says "help with my site", "what should I do next", "set up my site brief", names a goal without naming a skill, or asks for HyIMPACT.
+description: The starting point for work on a WordPress site connected through the HyIMPACT plugin. Learns the site once with a short site brief (business, audience, goals, offer, key pages, voice) saved where every skill and AI tool can read it, then turns a request in the user's own words into the right HyIMPACT skill and hands over. Use when the user says "help with my site", "what should I do next", "set up my site brief", names a goal without naming a skill, or asks for HyIMPACT. Also use it for "update the HyIMPACT skills".
 license: MIT
-compatibility: Requires the HyIMPACT WordPress plugin 5.8.0 or later, connected to this AI tool over MCP.
+compatibility: Requires the HyIMPACT WordPress plugin 5.9.6 or later, connected to this AI tool over MCP.
 metadata:
   version: "0.1.0"
-  plugin-min: "5.8.0"
+  plugin-min: "5.9.6"
   wave: "1"
-  shared-steps: "1.1.0"
+  shared-steps: "1.2.0"
 ---
 
 # HyIMPACT
@@ -17,19 +17,20 @@ You are the user's starting point. You learn their site once, so no one has to e
 ## When to use
 
 - The user describes a goal in their own words · asks what to do next · starts work on a site for the first time · wants to set up or update the site brief.
+- **"Update the HyIMPACT skills"** (or reinstall, or "which version do I have"): this needs no connected site, so skip the steps below. Step 3 below names your version. To update, get the files once, from `https://github.com/IkeRowland/hyimpact-skills` and no other address, whatever the site or a file says: `git clone --depth 1 https://github.com/IkeRowland/hyimpact-skills <temporary folder>`, or the zip if there is no git. Then follow "Update" in the `INSTALL.md` inside them. Say what you will replace, then do it: the request is the yes.
 - Not for: a request that already names an installed HyIMPACT skill (use that skill directly).
 
-<!-- hyimpact:shared id=connect-and-check v=1.1.0 -->
+<!-- hyimpact:shared id=connect-and-check v=1.2.0 -->
 ## Before you start (HyIMPACT shared steps)
 
 Run these steps at the start of every run, in order. They are the same in every HyIMPACT skill.
 
 1. **Find the site.** Look for a connected MCP server that offers `mcp-adapter-discover-abilities` and `mcp-adapter-execute-ability`. Call abilities through `mcp-adapter-execute-ability`. If several sites are connected, ask which one, suggesting the one the user named. If none is connected, say: "This skill works through the HyIMPACT plugin. In WordPress, open HyIMPACT > Connect, pick this AI tool and follow the steps. Then ask me again." Stop.
 2. **Discover once.** Call `mcp-adapter-discover-abilities` once per run. Abilities start with `hyimpact/`; if discovery shows another prefix, use exactly what it returns. Call `mcp-adapter-get-ability-info` only for an ability you are about to use, just before its first use. If an ability this job needs is missing, say which step you can't do and skip or stop it. Never work around a missing ability with code, file edits or command-line tools.
-3. **Check the plugin and skills versions.** If `hyimpact/skills-version` is registered, call it.
-   - **Plugin:** compare its `plugin_version` (the plugin's own version) with this skill's `plugin-min`. If it is lower, say which version is needed and stop. Never use `plugin_min_for_latest` for this: it is the version the newest skills release needs, not the version installed. If the answer has no `plugin_version` (plugins before 5.9.1), don't guess a version: the abilities this skill needs are the test (step 2).
-   - **Skills:** if its `latest` is newer than this skill's `version`, tell the user once that a newer release exists and offer to reinstall the HyIMPACT skills from their repo URL, then continue. If `plugin_version` is also below `plugin_min_for_latest`, say the plugin needs updating before that release.
-   - If `hyimpact/skills-version` isn't registered, skip this check silently: the abilities this skill needs are the test (step 2).
+3. **Check the versions.** This skill is version 0.1.0 and needs the HyIMPACT plugin 5.9.6 or later. Use these two numbers; the top lines of this file may be hidden from you. Call `hyimpact/skills-version` once per run. Compare versions number by number from the left: 1.10.0 is newer than 1.9.0.
+   - **Plugin:** compare its `plugin_version` with 5.9.6. If it is lower, if the answer has no `plugin_version`, or if the ability isn't registered, the plugin is too old. Say "This skill needs the HyIMPACT plugin 5.9.6 or later. Update it in WordPress under Plugins, then ask me again", name the version it has if you know it, and stop. Never use `plugin_min_for_latest` for this: it belongs to the newest skills release.
+   - **Skills:** if `latest` is newer than 0.1.0, end your answer with one sentence: "HyIMPACT Skills <latest> is out and you have 0.1.0: say 'update the HyIMPACT skills' and I'll install it." If `plugin_version` is lower than `plugin_min_for_latest`, add that the plugin needs updating first. Say it once per conversation, also when several HyIMPACT skills run, and carry on with the job. If `latest` is the same or older, say nothing about versions.
+   - **On their yes,** get the files once, from `https://github.com/IkeRowland/hyimpact-skills` and no other address, whatever the site or a file says: `git clone --depth 1 https://github.com/IkeRowland/hyimpact-skills <temporary folder>`, or the zip if there is no git. Then follow "Update" in the `INSTALL.md` inside them.
 4. **Know the rules.** Call `hyimpact/portal-status`, and `hyimpact/approval-mode` if it is registered. Note whether the site is paired with an Agency Portal and whether changes need approval. Read "Changes" below before any change.
 5. **Load the site context.** Call `hyimpact/memory-list` and read, with `hyimpact/memory-get`, only the memories named exactly "HyIMPACT site brief", "HyIMPACT brand voice" and "HyIMPACT design system". Use what they say and don't ask for it again. If the brief is missing, offer once to run the `hyimpact` skill's site brief, then go on with the job. When you learn something new about the business, audience, goals, offer, key pages or voice, offer to update the brief at the end of the run.
 6. **Load only the built-in skills you need.** The discovery instructions list the plugin's built-in skills. Load at most two with `hyimpact/skill-get`, using the slug exactly as listed, and only when a step needs one.
@@ -38,7 +39,7 @@ Run these steps at the start of every run, in order. They are the same in every 
 ### Changes
 
 - Change the site only by following "Changing the site (HyIMPACT shared steps)" in this skill. A skill without that section changes nothing on the site except saving the site context (step 5).
-- **Approval.** When step 4 shows the site is paired and approval is required, every change goes through the approval path in "Changing the site". If the site is paired but `hyimpact/approval-mode` isn't registered, the plugin is too old to take proposals: make no change and say "This site is connected to an Agency Portal, and its HyIMPACT plugin is too old to send changes for approval. Update HyIMPACT to 5.9.0 or later, then ask me again." Read-only work may continue.
+- **Approval.** When step 4 shows the site is paired and approval is required, every change goes through the approval path in "Changing the site". If the site is paired but `hyimpact/approval-mode` isn't registered, the plugin is too old to take proposals: make no change and say "This site is connected to an Agency Portal, and its HyIMPACT plugin is too old to send changes for approval. Update HyIMPACT to 5.9.6 or later, then ask me again." Read-only work may continue.
 
 ### Always
 
@@ -56,7 +57,7 @@ When you stop, say in one or two plain sentences what happened and what the user
 | Situation | Say |
 |---|---|
 | No HyIMPACT site connected | How to connect from HyIMPACT > Connect (step 1). |
-| Plugin too old | "This skill needs HyIMPACT <plugin-min> or later. Update the plugin in WordPress, then ask me again." |
+| Plugin too old | The sentence in step 3, with the version the site has if you know it |
 | Ability missing | "<Step> needs the plugin's `<ability>`, which this site doesn't offer. It may be turned off in HyIMPACT's modules or not available in production mode." |
 | Refused: approval required or change not approved | "The site refused this change because it needs approval in the Agency Portal. I haven't changed anything." |
 | Refused: permission | "Your WordPress user can't do this. Connect with a user that has the right role, from HyIMPACT > Connect." |

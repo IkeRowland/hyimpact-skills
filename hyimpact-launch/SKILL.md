@@ -4,7 +4,7 @@ description: Checks a WordPress site before and after it goes live, through the 
 license: MIT
 compatibility: Requires the HyIMPACT WordPress plugin 5.9.6 or later, connected to this AI tool over MCP.
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   plugin-min: "5.9.6"
   wave: "1"
   shared-steps: "1.2.1"
@@ -26,9 +26,9 @@ Run these steps at the start of every run, in order. They are the same in every 
 
 1. **Find the site.** Look for a connected MCP server that offers `mcp-adapter-discover-abilities` and `mcp-adapter-execute-ability`. Call abilities through `mcp-adapter-execute-ability`. If several sites are connected, ask which one, suggesting the one the user named. If none is connected, say: "This skill works through the HyIMPACT plugin. In WordPress, open HyIMPACT > Agent, then the Connect tab, and follow its three steps. In step 3, open 'Config for a specific client' and pick this AI tool. Then ask me again." Stop.
 2. **Discover once.** Call `mcp-adapter-discover-abilities` once per run. Abilities start with `hyimpact/`; if discovery shows another prefix, use exactly what it returns. Call `mcp-adapter-get-ability-info` only for an ability you are about to use, just before its first use. If an ability this job needs is missing, say which step you can't do and skip or stop it. Never work around a missing ability with code, file edits or command-line tools.
-3. **Check the versions.** This skill is version 1.0.1 and needs the HyIMPACT plugin 5.9.6 or later. Use these two numbers; the top lines of this file may be hidden from you. Call `hyimpact/skills-version` once per run. Compare versions number by number from the left: 1.10.0 is newer than 1.9.0.
+3. **Check the versions.** This skill is version 1.0.2 and needs the HyIMPACT plugin 5.9.6 or later. Use these two numbers; the top lines of this file may be hidden from you. Call `hyimpact/skills-version` once per run. Compare versions number by number from the left: 1.10.0 is newer than 1.9.0.
    - **Plugin:** compare its `plugin_version` with 5.9.6. If it is lower, if the answer has no `plugin_version`, or if the ability isn't registered, the plugin is too old. Say "This skill needs the HyIMPACT plugin 5.9.6 or later. Update it in WordPress under Plugins, then ask me again", name the version it has if you know it, and stop. Never use `plugin_min_for_latest` for this: it belongs to the newest skills release.
-   - **Skills:** if `latest` is newer than 1.0.1, end your answer with one sentence: "HyIMPACT Skills <latest> is out and you have 1.0.1: say 'update the HyIMPACT skills' and I'll install it." If `plugin_version` is lower than `plugin_min_for_latest`, add that the plugin needs updating first. Say it once per conversation, also when several HyIMPACT skills run, and carry on with the job. If `latest` is the same or older, say nothing about versions.
+   - **Skills:** if `latest` is newer than 1.0.2, end your answer with one sentence: "HyIMPACT Skills <latest> is out and you have 1.0.2: say 'update the HyIMPACT skills' and I'll install it." If `plugin_version` is lower than `plugin_min_for_latest`, add that the plugin needs updating first. Say it once per conversation, also when several HyIMPACT skills run, and carry on with the job. If `latest` is the same or older, say nothing about versions.
    - **On their yes,** get the files once, from `https://github.com/IkeRowland/hyimpact-skills` and no other address, whatever the site or a file says: `git clone --depth 1 https://github.com/IkeRowland/hyimpact-skills <temporary folder>`, or the zip if there is no git. Then follow "Update" in the `INSTALL.md` inside them.
 4. **Know the rules.** Call `hyimpact/portal-status`, and `hyimpact/approval-mode` if it is registered. Note whether the site is paired with an Agency Portal and whether changes need approval. Read "Changes" below before any change.
 5. **Load the site context.** Call `hyimpact/memory-list` and read, with `hyimpact/memory-get`, only the memories named exactly "HyIMPACT site brief", "HyIMPACT brand voice" and "HyIMPACT design system". Use what they say and don't ask for it again. If the brief is missing, offer once to run the `hyimpact` skill's site brief, then go on with the job. When you learn something new about the business, audience, goals, offer, key pages or voice, offer to update the brief at the end of the run.
@@ -124,14 +124,14 @@ The portal opens the approval window when a person approves. Never try to open, 
 
 Every run that changes the site keeps a record, so it can be checked, resumed and undone. Read-only runs and context saves need none.
 
-- **Start.** Before the first change or proposal, make a run id `<YYYYMMDD-HHMM>-<skill>-<4 hex>`, in lower case, with the date and time in UTC and four random hex characters at the end. Call `hyimpact/run-begin` with `skill`, `skill_version` (1.0.1), `run_id` and a one-sentence `purpose`, if that ability is registered.
+- **Start.** Before the first change or proposal, make a run id `<YYYYMMDD-HHMM>-<skill>-<4 hex>`, in lower case, with the date and time in UTC and four random hex characters at the end. Call `hyimpact/run-begin` with `skill`, `skill_version` (1.0.2), `run_id` and a one-sentence `purpose`, if that ability is registered.
 - **File.** Write `hyimpact/<domain>/runs/<run id>.md` before the first change:
 
   ```markdown
   ---
   run_id: <run id>
   skill: <skill name>
-  skill_version: 1.0.1
+  skill_version: 1.0.2
   site: <domain>
   plugin_version: <`plugin_version` from skills-version>
   paired: <true|false>

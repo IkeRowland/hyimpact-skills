@@ -2,6 +2,13 @@
 
 All notable changes to HyIMPACT Skills are listed here. Versions follow [Semantic Versioning](https://semver.org/).
 
+## 1.0.2 (2027-01-01)
+
+### Changed
+
+- The README and the install guide say that, on Windows, the command for connecting Claude Code works in PowerShell and Command Prompt from HyIMPACT plugin 5.9.7. Git Bash is only needed with 5.9.6.
+- Only the guides changed; the skills work as in 1.0.1.
+
 ## 1.0.1 (2027-01-01)
 
 ### Fixed

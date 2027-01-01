@@ -30,7 +30,7 @@ More skills (cloning, migration, maintenance and more) arrive in later releases.
 
 - A WordPress site with the **HyIMPACT plugin 5.9.6 or later** installed and **AI Abilities** turned on (in WordPress: **HyIMPACT > Agent**, on the **Connect** tab).
 - An AI tool that reads agent skills: **Claude Code**, **Claude Desktop** (the Code tab) or **OpenCode**. Cursor and Codex read the same kind of skills, but we haven't tested them yet.
-- Your AI tool connected to the site. In WordPress, open **HyIMPACT > Agent**, then the **Connect** tab, and follow its three steps. In step 3, open "Config for a specific client" and pick your AI tool. On Windows, run the command for Claude Code in Git Bash: it doesn't work in PowerShell yet. Connect with your own WordPress user, never a shared login, so the site's log shows who did what.
+- Your AI tool connected to the site. In WordPress, open **HyIMPACT > Agent**, then the **Connect** tab, and follow its three steps. In step 3, open "Config for a specific client" and pick your AI tool. Run the command for Claude Code in the folder you work in. On Windows it works in PowerShell and Command Prompt from plugin 5.9.7; with 5.9.6, run it in Git Bash. Connect with your own WordPress user, never a shared login, so the site's log shows who did what.
 
 ## Install
 

@@ -45,8 +45,8 @@ If the user gave you a local copy of the repository instead, use that folder as 
 The skills work only through the HyIMPACT WordPress plugin. Check whether an MCP server that offers `mcp-adapter-discover-abilities` is connected.
 
 - If it is, say which site it is.
-- If it isn't, tell the user: "To use the skills, connect me to your site. In WordPress, open HyIMPACT > Connect, pick this AI tool and follow the steps." Each person should connect with their own WordPress user, never a shared login, with the lowest role the work needs (Editor for content, Administrator for settings, themes, plugins or tracking), so the site's log shows who did what.
-- Never ask the user to type a password, application password, API key or license key in the chat. The Connect page sets the connection up in the tool's own settings.
+- If it isn't, tell the user: "To use the skills, connect me to your site. In WordPress, open HyIMPACT > Agent, then the Connect tab, and follow its three steps. In step 3, open 'Config for a specific client', pick this AI tool and use 'Copy config'." For Claude Code on Windows, add that the copied command must run in Git Bash, not PowerShell, in the folder the user works in. Each person should connect with their own WordPress user, never a shared login, with the lowest role the work needs (Editor for content, Administrator for settings, themes, plugins or tracking), so the site's log shows who did what.
+- Never ask the user to type a password, application password, API key or license key in the chat. The copied config holds a password: it belongs in the tool's own settings or the terminal, never in this chat.
 
 ## 6. Report
 

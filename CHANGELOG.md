@@ -2,6 +2,14 @@
 
 All notable changes to HyIMPACT Skills are listed here. Versions follow [Semantic Versioning](https://semver.org/).
 
+## 1.0.1 (2027-01-01)
+
+### Fixed
+
+- The directions for connecting a site and turning modules on now match the HyIMPACT plugin's menu: connect under HyIMPACT > Agent, on the Connect tab, and turn modules on under HyIMPACT > Settings, on the Modules tab. Earlier directions named screens that don't exist.
+- Messages that ask you to check AI Abilities, the Google module or the PageSpeed Insights key now say where to find them.
+- The install guide prepares all skills first and then moves them in at once, so OpenCode no longer stops partway.
+
 ## 1.0.0 (2027-01-01)
 
 The first public release: 15 skills for working on a WordPress site through the HyIMPACT plugin 5.9.6 or later. Tested in Claude Code, the Code tab in Claude Desktop and OpenCode.

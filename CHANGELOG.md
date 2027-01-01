@@ -2,7 +2,7 @@
 
 All notable changes to HyIMPACT Skills are listed here. Versions follow [Semantic Versioning](https://semver.org/).
 
-## Unreleased
+## 1.0.0 (2027-01-01)
 
 The first public release: 15 skills for working on a WordPress site through the HyIMPACT plugin 5.9.6 or later. Tested in Claude Code, the Code tab in Claude Desktop and OpenCode.
 

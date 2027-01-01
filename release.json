@@ -1,0 +1,23 @@
+{
+  "version": "1.0.0",
+  "released": "2027-01-01",
+  "plugin_min": "5.9.6",
+  "notes_url": "https://github.com/IkeRowland/hyimpact-skills/releases/tag/v1.0.0",
+  "skills": {
+    "hyimpact": "sha256:c026928c917291ff47b558bbf149731116ecb71276eb44a565f9b23408f27498",
+    "hyimpact-accessibility": "sha256:774e305972626485a1a1797eee3546ea90d34fa4075e20aee7097ac8c29c7322",
+    "hyimpact-ai-search": "sha256:4f296d48ad69b32d8a15771c9ca9d9e583e6b0c138ac7c505634aa5db9dc9481",
+    "hyimpact-build": "sha256:f429a01c3ab7bfef25aad9e6d94fb40dece2b02a00552e0f2f25ad2bb470427e",
+    "hyimpact-content": "sha256:c54f90058cf31f1066551354666333b9cbf652028997dbe76440fd00f4b6c9a9",
+    "hyimpact-cro": "sha256:bde70fe8a507556ec05d4fccad2bbd97eb3bcebd744358db77a6910b58f50914",
+    "hyimpact-design": "sha256:32bdcb4478169c2514db74cb1fdbcdddd741b3d54762feca481b741201d1781f",
+    "hyimpact-launch": "sha256:e82c8463b236e4394ab3c9ff4fc409929da0bf9fe55ae1694da488c4887f2338",
+    "hyimpact-local-seo": "sha256:8ffe1d607a2eb023c30e3ec98840a81cd9f27e71a4d0e79830e6610636e259e2",
+    "hyimpact-performance": "sha256:233322cb901051c9b27b06a7409c139f35b5bc2ed32afdb2f3d97ea7a1f45904",
+    "hyimpact-seo-audit": "sha256:3a4d8e3b7ce92bc13371370bf47ba728124ef3cc01841cc26c2b0347e039c79e",
+    "hyimpact-site-architecture": "sha256:6c31a64b078e22937e296f197b9f2a62023ad7cf1616dcafc06bd51c4a88c4a1",
+    "hyimpact-site-report": "sha256:8e18d03689fbea6d09c0d0818b18ac2222f42d83bc49f5527bf6b05179aaf076",
+    "hyimpact-tracking": "sha256:e903af679ed36d3a1b4be53659aa0e8faa1ea951f9daa9a4006da55af6b54ec8",
+    "hyimpact-woocommerce": "sha256:cad5d92b3dbb5e85a9979c03d2956d54ceea4f79649df527bf3a23801c79ce54"
+  }
+}

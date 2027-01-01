@@ -4,14 +4,15 @@ All notable changes to HyIMPACT Skills are listed here. Versions follow [Semanti
 
 ## Unreleased
 
+The first public release: 15 skills for working on a WordPress site through the HyIMPACT plugin 5.9.6 or later. Tested in Claude Code, the Code tab in Claude Desktop and OpenCode.
+
 ### Added
 
 - `hyimpact`: the starting point. Learns your site once with a short site brief, saves it where every skill and AI tool can read it, and routes your request to the right skill.
-- `hyimpact-seo-audit`: a read-only SEO audit of the whole site or one page, with your own Search Console data when connected and a prioritized action plan.
+- `hyimpact-seo-audit`: a read-only SEO audit of the whole site or one page, with your own Search Console data when connected and a prioritized action plan. With your yes, it applies the plan through the plugin and re-checks the changed pages.
 - Install guide written for your AI ([INSTALL.md](INSTALL.md)).
 - Updates: a skill tells you once when a newer release is out, and "update the HyIMPACT skills" installs it. Every skill checks that your plugin is new enough before it starts (HyIMPACT 5.9.6 or later).
 - Changing a site safely: every skill that changes a site plays its plan back first, keeps a run record you can check and resume, verifies each change and can undo it. On a site connected to an Agency Portal that requires approval, the skill sends one proposal for the portal and makes only the approved changes while the approval window is open.
-- `hyimpact-seo-audit` can now apply its action plan through the plugin's own action-plan skill, then re-checks the changed pages.
 - `hyimpact-ai-search`: AI-crawler access, llms.txt, organization and page schema, plain answers and agent readiness, with fixes through the plugin. No AI-visibility tracking.
 - `hyimpact-local-seo`: name, address and phone consistency, local business schema and location pages on the site. Google Business Profile and map rankings are out of scope.
 - `hyimpact-performance`: Core Web Vitals from real-visitor data first, causes and ranked fixes; applies the plugin's speed fixes one at a time and measures before and after.

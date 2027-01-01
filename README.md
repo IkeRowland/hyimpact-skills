@@ -38,7 +38,7 @@ Give your AI this one line:
 
 > Install the HyIMPACT skills from https://github.com/IkeRowland/hyimpact-skills by following its INSTALL.md.
 
-Your AI works out which tool it runs in, copies the skills to the right folder and tells you what it installed. The steps it follows are in [INSTALL.md](INSTALL.md). To update, give it the same line again. To remove the skills, ask it to remove the HyIMPACT skills.
+Your AI works out which tool it runs in, copies the skills to the right folder and tells you what it installed. The steps it follows are in [INSTALL.md](INSTALL.md). To update later, say "update the HyIMPACT skills". To remove them, say "remove the HyIMPACT skills".
 
 ## Use
 

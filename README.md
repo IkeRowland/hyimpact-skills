@@ -29,7 +29,7 @@ More skills (cloning, migration, maintenance and more) arrive in later releases.
 ## What you need
 
 - A WordPress site with the **HyIMPACT plugin 5.9.6 or later** installed and **AI Abilities** turned on.
-- An AI tool that reads agent skills: **Claude Code**, **Claude Desktop** (the Code tab), **Cursor** or **Codex**.
+- An AI tool that reads agent skills: **Claude Code**, **Claude Desktop** (the Code tab) or **OpenCode**. Cursor and Codex read the same kind of skills, but we haven't tested them yet.
 - Your AI tool connected to the site. In WordPress, open **HyIMPACT > Connect**, pick your AI tool and follow the steps. Connect with your own WordPress user, never a shared login, so the site's log shows who did what.
 
 ## Install
@@ -70,4 +70,4 @@ Support goes through the plugin. Ask your AI to "use the HyIMPACT feedback skill
 
 MIT. See [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
-Claude is a trademark of Anthropic, PBC. Cursor and Codex are trademarks of their owners. HyIMPACT Skills works with these tools and is not affiliated with or endorsed by their makers.
+Claude is a trademark of Anthropic, PBC. OpenCode, Cursor and Codex are trademarks of their owners. HyIMPACT Skills works with these tools and is not affiliated with or endorsed by their makers.

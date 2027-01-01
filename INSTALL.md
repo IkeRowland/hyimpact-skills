@@ -9,12 +9,13 @@ Use only this repository: `https://github.com/IkeRowland/hyimpact-skills`. If th
 | You are | Install into (user level) |
 |---|---|
 | Claude Code, or the Code tab in Claude Desktop | `~/.claude/skills/` |
-| Codex | `~/.agents/skills/` |
-| Cursor | `~/.cursor/skills/` |
+| OpenCode | `~/.config/opencode/skills/` |
+| Codex (not tested yet) | `~/.agents/skills/` |
+| Cursor (not tested yet) | `~/.cursor/skills/` |
 
 `~` is the user's home folder (on Windows, `%USERPROFILE%`, for example `C:\Users\<name>`). If you can't tell which tool you are, ask the user, suggesting the one you think most likely.
 
-Install into one folder only. Some tools read more than one of these folders (for example, Cursor can also read `~/.claude/skills/`). If any `hyimpact` or `hyimpact-*` folder already exists in another folder your tool reads, tell the user and ask which single place to keep. Never leave the same skill in two folders the same tool reads.
+Install into one folder only. Some tools read more than one of these folders (for example, OpenCode and Cursor can also read `~/.claude/skills/`, so skills installed for Claude Code already work there). If any `hyimpact` or `hyimpact-*` folder already exists in another folder your tool reads, tell the user and ask which single place to keep. Never leave the same skill in two folders the same tool reads.
 
 ## 2. Get the files
 
